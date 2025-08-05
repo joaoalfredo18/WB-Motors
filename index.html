@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WB Motors</title>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body>
+   <header class="hidden">
+    <img src="./assets/images/gere_uma_logo_com_elementos_automotivo_com_o_nome__WB_Motors____porém_minimalista_para_uma_site_automotivo_que_tem_suas_cores_base__0A0A0A-removebg-preview.png" alt="" width="300px">
+   </header>
+   <nav class="hidden">
+    <ul>
+        <li><a href="#ofert">Oferta</a></li>
+        <li><a href="#veiculo">Carros</a></li>
+        <li><a href="#qualidadehidden">Qualidade</a></li>
+        <li><a href="#contact">Contato</a></li>
+    </ul>
+   </nav>
+   <section id="ofert">
+    <div class="divmae hidden">
+        <div class="divfilha hidden">
+        <p>
+         2021 <br> Mercedes E63 AMG
+      <br><br><br><br><br>
+   R$ 1.000.000,00</p>
+        
+        
+       </div>
+       <div class="stats hidden">
+        <p>Motor V8 Bi-Turbo 612 Cavalos e 
+            <br>86,7 kgfm de torque</p>
+        <p>Câmbio 9G-Tronic de dupla embreagem e 
+            <br>tração integral 4MATIC+. </p>
+            <p>Sistema MBUX, 
+               <br>faróis MULTIBEAM LED</p>
+       </div>
+    </div>
+   </section>
+   <div class="divref hidden">
+   <h2 class="hidden">Somos Referência!</h2>
+   <p>Trazemos os melhores carros <br>
+para te proporcionar o que você merece!</p>
+</div>
+<section id="veiculo">
+    <h2>Confira Nossos Veículos</h2>
+<div class="carousel hidden">
+    <div class="slides ">
+        <div class="slide hidden">
+            <img src="./assets/images/2024-chevrolet-camaro-ss-collectors-edition-1-647e1933c6c20.avif" class="float" alt="Camaro V8 2024">
+            <p>Camaro V8 2024 <br> R$ 532.540,00</p>
+        </div>
+        <div class="slide hidden">
+            <img src="./assets/images/maxresdefault.jpg" class="float" alt="Ferrari F8 Spider 2022">
+            <p>Ferrari F8 Spider 2022 <br> R$ 4.000.000,00</p>
+        </div>
+        <div class="slide hidden">
+            <img src="./assets/images/P90549616_highRes_the-new-bmw-330i-sed-1.avif" class="float" alt="BMW Série 3 2025">
+            <p>BMW Série 3 2025 <br> R$ 320.120,00</p>
+        </div>
+        <div class="slide hidden">
+            <img src="./assets/images/a241358-large.avif"  class="float" alt="Audi A3 2025">
+            <p>Audi A3 2025 <br> R$ 344.990,00</p>
+        </div>
+        <div class="slide hidden">
+            <img src="./assets/images/land-rover1_19122024_81861_1280_960.jpg" class="float" alt="Land Rover Defender 2025">
+            <p>Land Rover Defender 2025 <br> R$ 697.461,00</p>
+        </div>
+        <div class="slide hidden">
+            <img src="./assets/images/toyota-corolla-altis-hybrid-premium-2025-6.jpg" class="float" alt="Toyota Corolla Altis Hybrid Premium 2025">
+            <p>Toyota Corolla Altis Hybrid Premium 2025 <br> R$ 199.990,00</p>
+        </div>
+        <div class="slide hidden">
+            <img src="./assets/images/honda-civic-advanced-hybrid-2026.jpg" class="float"  alt="Honda Civic Advanced Hybrid 2026">
+            <p>Honda Civic Advanced Hybrid 2026 <br> R$ 265.900,00</p>
+        </div>
+    </div>
+
+    
+    <button class="prev glow">&#10094;</button>
+    <button class="next glow">&#10095;</button>
+
+</div>
+
+    
+</section>
+<section id="qualidadehidden">
+    <h2>Qualidade No Que Fazemos</h2>
+    <div class="divquali hidden">
+        <img src="./assets/images/@perform4nce.jpeg" alt="" width="500px">
+    <p>Nossos Carros passam por um rigoroso teste de qualidade , <br> além de passarem pelo teste do dinamomêtro para comprovar sua potência. <br> Também são higienizados e passam por uma estética automotiva, tudo isso <br> para te gerar uma experiência única e inesquecível.</p>
+
+</div>
+</section>
+<section id="contact">
+    <div class="divcontato hidden">
+               
+            
+                <form action="#" class="hidden">
+                        <label for="" id="form">Nome:</label>
+                        <input id="itemcontato" type="text">
+                        <br>
+                        <br>
+                        <label for="" id form>E-Mail:</label>
+                        <input type="text" id="itemcontato">
+                        <br>
+                        <br>
+                        <label for="" id form>Telefone:</label>
+                        <input type="text" id="itemcontato">
+                        <button id="butaum">Enviar</button>
+                    
+                </form>
+                
+                <p class="hidden">Entre em contato e realize seu Sonho!</p>
+            </div>
+
+</section>
+<script>
+const slides = document.querySelector('.slides');
+const slideCount = document.querySelectorAll('.slide').length;
+let index = 0;
+
+document.querySelector('.next').addEventListener('click', () => {
+    index = (index + 1) % slideCount;
+    slides.style.transform = `translateX(-${index * 400}px)`;
+});
+
+document.querySelector('.prev').addEventListener('click', () => {
+    index = (index - 1 + slideCount) % slideCount;
+    slides.style.transform = `translateX(-${index * 400}px)`;
+});
+</script>
+<footer class="hidden">
+   Desenvolvido por : João Alfredo
+</footer>
+<script>
+
+window.addEventListener("load", () => {
+    document.querySelectorAll(".hidden").forEach((el, index) => {
+        setTimeout(() => {
+            el.classList.remove("hidden");
+            el.classList.add(index % 2 === 0 ? "animate-fadeUp" : "animate-fadeRight");
+        }, index * 200);
+    });
+});
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.remove("hidden");
+            entry.target.classList.add("animate-fadeUp");
+            observer.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.1
+});
+
+document.querySelectorAll(".hidden").forEach(el => {
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>
